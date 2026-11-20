@@ -39,7 +39,7 @@ proxies:
   down: 55 Mbps
 - name: United States_Los Angeles_hysteria_11
   type: hysteria
-  server: 38.6.222.130
+  server: 38.6.222.131
   port: 11008
   auth-str: dongtaiwang.com
   sni: bing.com
@@ -49,11 +49,11 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: United States_None_hysteria_21
+- name: United States_Los Angeles_hysteria_21
   type: hysteria
-  server: 198.200.57.142
-  port: 22335
-  auth-str: github.com/Alvin9999-newpac/fanqiang
+  server: 38.6.222.132
+  port: 11008
+  auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true
   alpn:
@@ -132,7 +132,7 @@ proxies:
   down: 55 Mbps
 - name: United States_None_hy_1
   type: hysteria
-  server: 137.175.82.44
+  server: 137.175.82.41
   port: 20022
   ports: 20022
   auth_str: dongtaiwang.com
@@ -194,7 +194,7 @@ proxy-groups:
   - DIRECT
   - Germany_None_hysteria_01
   - United States_Los Angeles_hysteria_11
-  - United States_None_hysteria_21
+  - United States_Los Angeles_hysteria_21
   - United States_None_mieru_31
   - Taiwan_Shenkeng District_hysteria_41
   - France_None_hysteria_51
@@ -213,7 +213,7 @@ proxy-groups:
   proxies:
   - Germany_None_hysteria_01
   - United States_Los Angeles_hysteria_11
-  - United States_None_hysteria_21
+  - United States_Los Angeles_hysteria_21
   - United States_None_mieru_31
   - Taiwan_Shenkeng District_hysteria_41
   - France_None_hysteria_51
