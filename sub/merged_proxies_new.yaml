@@ -93,42 +93,36 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: France_None_hysteria_61
-  type: hysteria
-  server: 62.210.124.132
-  port: 24667
-  auth-str: dongtaiwang.com
-  sni: bing.com
+- name: Unknown_hysteria2_61
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::10
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
   skip-cert-verify: true
   alpn:
   - h3
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-- name: France_None_hysteria_71
-  type: hysteria
-  server: 62.210.70.191
-  port: 23556
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  sni: bing.com
+  udp: true
+- name: Unknown_hysteria2_71
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::11
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
   skip-cert-verify: true
   alpn:
   - h3
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-- name: France_None_hysteria_81
-  type: hysteria
-  server: 62.210.70.191
-  port: 23556
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  sni: bing.com
+  udp: true
+- name: Unknown_hysteria2_81
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::12
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
   skip-cert-verify: true
   alpn:
   - h3
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
+  udp: true
 - name: United States_None_hy_1
   type: hysteria
   server: 137.175.82.41
@@ -197,9 +191,9 @@ proxy-groups:
   - United States_None_hysteria2_31
   - United States_None_hysteria2_41
   - France_None_hysteria_51
-  - France_None_hysteria_61
-  - France_None_hysteria_71
-  - France_None_hysteria_81
+  - Unknown_hysteria2_61
+  - Unknown_hysteria2_71
+  - Unknown_hysteria2_81
   - United States_None_hy_1
   - United States_None_hy_2
   - Germany_None_hy_3
@@ -216,9 +210,9 @@ proxy-groups:
   - United States_None_hysteria2_31
   - United States_None_hysteria2_41
   - France_None_hysteria_51
-  - France_None_hysteria_61
-  - France_None_hysteria_71
-  - France_None_hysteria_81
+  - Unknown_hysteria2_61
+  - Unknown_hysteria2_71
+  - Unknown_hysteria2_81
   - United States_None_hy_1
   - United States_None_hy_2
   - Germany_None_hy_3
