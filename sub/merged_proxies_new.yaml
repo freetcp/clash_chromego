@@ -37,10 +37,10 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: United States_Los Angeles_hysteria_11
+- name: France_None_hysteria_11
   type: hysteria
-  server: 38.6.222.131
-  port: 11008
+  server: 62.210.124.132
+  port: 24667
   auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true
@@ -49,10 +49,10 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: United States_Los Angeles_hysteria_21
+- name: France_None_hysteria_21
   type: hysteria
-  server: 38.6.222.132
-  port: 11008
+  server: 62.210.124.132
+  port: 24667
   auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true
@@ -190,8 +190,8 @@ proxy-groups:
   - 自动选择
   - DIRECT
   - Germany_None_hysteria_01
-  - United States_Los Angeles_hysteria_11
-  - United States_Los Angeles_hysteria_21
+  - France_None_hysteria_11
+  - France_None_hysteria_21
   - United States_None_hysteria2_31
   - United States_None_hysteria2_41
   - France_None_hysteria_51
@@ -209,8 +209,8 @@ proxy-groups:
   tolerance: 50
   proxies:
   - Germany_None_hysteria_01
-  - United States_Los Angeles_hysteria_11
-  - United States_Los Angeles_hysteria_21
+  - France_None_hysteria_11
+  - France_None_hysteria_21
   - United States_None_hysteria2_31
   - United States_None_hysteria2_41
   - France_None_hysteria_51
