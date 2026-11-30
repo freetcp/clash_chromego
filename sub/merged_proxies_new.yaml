@@ -37,10 +37,10 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: France_None_hysteria_11
+- name: United States_Los Angeles_hysteria_11
   type: hysteria
-  server: 62.210.124.132
-  port: 24667
+  server: 38.6.222.131
+  port: 11008
   auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true
@@ -49,10 +49,10 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: France_None_hysteria_21
+- name: United States_Los Angeles_hysteria_21
   type: hysteria
-  server: 62.210.124.132
-  port: 24667
+  server: 38.6.222.132
+  port: 11008
   auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true
@@ -61,15 +61,15 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: United States_None_hysteria2_31
+- name: Hong Kong_Central_hysteria2_31
   type: hysteria2
-  server: 198.247.124.187
-  port: 23456
-  password: dongtaiwang.com
-  up: 10
-  down: 10
-  sni: www.bing.com
-  skip-cert-verify: true
+  server: quick.634570.xyz
+  port: 34567
+  password: alvin9999.com
+  sni: quick.634570.xyz
+  skip-cert-verify: false
+  up: 10 Mbps
+  down: 10 Mbps
   alpn:
   - h3
   udp: true
@@ -190,9 +190,9 @@ proxy-groups:
   - 自动选择
   - DIRECT
   - Germany_None_hysteria_01
-  - France_None_hysteria_11
-  - France_None_hysteria_21
-  - United States_None_hysteria2_31
+  - United States_Los Angeles_hysteria_11
+  - United States_Los Angeles_hysteria_21
+  - Hong Kong_Central_hysteria2_31
   - United States_None_hysteria2_41
   - France_None_hysteria_51
   - Unknown_hysteria2_61
@@ -209,9 +209,9 @@ proxy-groups:
   tolerance: 50
   proxies:
   - Germany_None_hysteria_01
-  - France_None_hysteria_11
-  - France_None_hysteria_21
-  - United States_None_hysteria2_31
+  - United States_Los Angeles_hysteria_11
+  - United States_Los Angeles_hysteria_21
+  - Hong Kong_Central_hysteria2_31
   - United States_None_hysteria2_41
   - France_None_hysteria_51
   - Unknown_hysteria2_61
